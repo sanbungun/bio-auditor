@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bio Circuit Auditor</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="header">
+        <div>
+          <h1>Bio Circuit Auditor</h1>
+          <p id="pageLabel">Current tab</p>
+        </div>
+        <button id="optionsButton" class="secondary-button">Settings</button>
+      </header>
+
+      <section class="controls">
+        <button id="auditButton" class="primary-button">Analyze page</button>
+        <button id="copyButton" class="secondary-button" disabled>Copy JSON</button>
+      </section>
+
+      <section id="status" class="status">Ready to inspect the visible page text.</section>
+
+      <section id="summary" class="summary" hidden>
+        <div><span>Score</span><strong id="scoreValue">--</strong></div>
+        <div><span>Logic</span><strong id="logicValue">--</strong></div>
+        <div><span>Parts</span><strong id="partsValue">--</strong></div>
+      </section>
+
+      <pre id="result" class="result"></pre>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

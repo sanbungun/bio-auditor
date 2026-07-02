@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Bio Circuit Auditor",
+  "version": "0.1.0",
+  "description": "Scrape biotech pages and audit genetic construct logic as strict JSON.",
+  "action": {
+    "default_title": "Bio Circuit Auditor",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.openai.com/*"
+  ],
+  "background": {
+    "service_worker": "service-worker.js"
+  }
+}
